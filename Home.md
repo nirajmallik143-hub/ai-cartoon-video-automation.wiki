@@ -1,0 +1,2 @@
+Welcome to the ai-cartoon-video-automation wiki!
+Can you make USA content cartoon videos educational purpose 1 long one Short USA accient with educational science quantam physics quantam computer netwon laws of motion 
